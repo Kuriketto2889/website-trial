@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Website Validation</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="validation-shell">
+    <header class="system-header">
+      <p class="system-label">WEBSITE VALIDATION</p>
+      <p id="progress">01 / 05</p>
+    </header>
+
+    <section class="question-panel" aria-labelledby="question-text">
+      <h1 id="question-text">Does this page load correctly on your device?</h1>
+
+      <div class="button-row">
+        <button id="yes-button" type="button">Yes</button>
+        <button id="no-button" type="button">No</button>
+      </div>
+
+      <p id="status-message" aria-live="polite"></p>
+    </section>
+    <section
+  id="reveal-screen"
+  class="reveal-screen"
+  aria-labelledby="reveal-title"
+  hidden
+>
+  <p class="reveal-kicker">VALIDATION COMPLETE</p>
+  <h2 id="reveal-title">Last Question, Evette.</h2>
+  <p class="invitation-copy">Nood tayo sine, tara g?</p>
+
+ <div class="countdown-panel">
+  <p class="countdown-label">TIME UNTIL SHOWTIME</p>
+
+  <div class="countdown-grid" aria-live="off">
+    <div class="countdown-unit">
+      <span class="countdown-value" id="countdown-days">--</span>
+      <span class="countdown-unit-label">Days</span>
+    </div>
+    <div class="countdown-unit">
+      <span class="countdown-value" id="countdown-hours">--</span>
+      <span class="countdown-unit-label">Hours</span>
+    </div>
+    <div class="countdown-unit">
+      <span class="countdown-value" id="countdown-minutes">--</span>
+      <span class="countdown-unit-label">Minutes</span>
+    </div>
+    <div class="countdown-unit">
+      <span class="countdown-value" id="countdown-seconds">--</span>
+      <span class="countdown-unit-label">Seconds</span>
+    </div>
+  </div>
+
+  <p id="countdown-status" aria-live="polite"></p>
+</div>
+
+<section class="event-details" aria-labelledby="event-details-title">
+  <h3 id="event-details-title">EVENT DETAILS</h3>
+  <dl>
+    <div>
+      <dt>Movie:</dt>
+      <dd>
+        Avengers: Doomsday <small class="ticket-note">(Free Tickets)</small>
+    </dd>
+    </div>
+    <div>
+      <dt>Date and Time:</dt>
+      <dd>Saturday, December 19, 2026 at 9:20 AM Philippine Standard Time (UTC+8)</dd>
+    </div>
+    <div>
+      <dt>Location:</dt>
+      <dd>SM City Zamboanga</dd>
+    </div>
+  </dl>
+</section>
+
+  <div class="button-row">
+    <button id="accept-button" type="button">Yes</button>
+    <button id="decline-button" type="button">No</button>
+  </div>
+
+  <p id="no-remark" class="no-remark" aria-live="polite" hidden></p>
+  <p id="reveal-message" aria-live="polite"></p>
+</section>
+<section
+  id="receipt-screen"
+  class="reveal-screen receipt-screen"
+  aria-labelledby="receipt-title"
+  hidden
+>
+  <p class="reveal-kicker">RESPONSE RECEIPT</p>
+  <h2 id="receipt-title">Yehey! See you, Ibet!</h2>
+  <p class="invitation-copy">Walang bawian dito ha! May resibo ako BWAHAHAHA</p>
+
+  <div class="receipt-details">
+    <p><strong>Question:</strong>Nood tayo Avengers: Doomsday</p>
+    <p><strong>Response:</strong> YES</p>
+    <p>
+      <strong>Accepted at:</strong>
+      <time id="receipt-time"></time>
+    </p>
+    <p>
+      <strong>Movie night:</strong>
+      Saturday, December 19, 2026 at 9:20 AM Philippine Standard Time (UTC+8)
+    </p>
+  </div>
+
+  <p id="receipt-status" aria-live="polite"></p>
+</section>
+  </main>
+</body>
+</html>
