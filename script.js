@@ -9,13 +9,13 @@ let currentQuestion = 0;
 let isTransitioning = false;
 
 const noButtonRemarks = [
-  "Sigina, Ibet!!",
-  "Minsan lang ako magyaya oh!",
+  "Sure ka na?",
+  "Minsan lang ako mag-libre oh.",
   "Libre ko na ang tickets!",
-  "Iniiwasan mo talaga ako.",
-  "DI AKO PAPAYAG 'DI MATULOY!",
-  "Christmas naman, please? :<",
+  "Snabber talaga siya, guys.",
   "Worth it, promise!",
+  "Please~",
+  "Hirap manood mag-isa.",
 ];
 
 let lastNoButtonRemark = "";
